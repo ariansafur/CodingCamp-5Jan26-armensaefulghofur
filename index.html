@@ -7,13 +7,61 @@
 
     <!-- css external -->
      <link rel="stylesheet" href="css/styles.css">
+    <!-- css tailwind -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 <body>
-    <header></header>
+    <!-- header content -->
+    <header>
+        <h1 class="text font-bold text-2xl ">To Do List - Armen</h1>
+    </header>
 
-    <main></main>
+    <!-- main content -->
+    <main class="p-2 border rounded">
+        <section>
+            <form action="">
+                <input class="border rounded p-2 m-1" type="text" id="todo-input" placeholder="Enter new todo">
+                <input class="border rounded p-2 m-1" type="date" name="" id="todo-date">
+                
+            </form>
 
-    <footer></footer>
+            <button onclick="addTodo()" class="border bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 m-1 rounded"
+                type="button">Add Todo</button>
+        </section>
+
+        <section>
+            <ul>
+                <li>
+                    <form action="">
+                        <input class="border rounded p-2 m-1" type="date" name="" id="filter-date">
+                    </form>    
+                </li>
+            </ul>
+            
+            <button onclick="filterTodo()" class="border rounded p-2 m-1 bg-blue-500 hover:bg-blue-700 text-white">Filter</button>
+            <button onclick="removeFilterTodo()" class="border rounded p-2 m-1 bg-blue-500 hover:bg-blue-700 text-white">Remove Filter</button>
+            <br>
+            <button onclick="removeAllTodo()" class="border rounded p-2 m-1 bg-red-500 hover:bg-red-700 text-white">Clear All
+                Todo</button>
+        </section>
+
+        <section class="pt-2">
+            <header>
+                <h1 class="text-2xl font-semibold">List of Todos</h1>
+            </header>
+        
+            <ul class="pt-2" id="todo-list">
+                <!-- Todo items will be dynamically added here -->
+                <li>No todos available</li>
+            </ul>
+        </section>
+    </main>
+
+    <!-- footer content -->
+    <footer>
+        <p class="text-center pt-4">© 2026 Armen's Todo List</p>
+    </footer>
+
     <!-- js external -->
      <script src="js/script.js"></script>
 </body>

@@ -18,18 +18,23 @@
 
     <!-- main content -->
     <main class="p-2 border rounded">
+        <!-- section for adding todo -->
         <section>
+            <!-- input form of todo -->
             <form action="">
+                <!-- todo content -->
                 <input class="border rounded p-2 m-1" type="text" id="todo-input" placeholder="Enter new todo">
+                <!-- todo date -->
                 <input class="border rounded p-2 m-1" type="date" name="" id="todo-date">
-                
             </form>
-
+            <!-- button to add todo -->
             <button onclick="addTodo()" class="border bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 m-1 rounded"
                 type="button">Add Todo</button>
         </section>
 
+        <!-- section for filtering todo list -->
         <section>
+            <!-- date input for filtering -->
             <ul>
                 <li>
                     <form action="">
@@ -37,19 +42,23 @@
                     </form>    
                 </li>
             </ul>
-            
+            <!-- filter button -->
             <button onclick="filterTodo()" class="border rounded p-2 m-1 bg-blue-500 hover:bg-blue-700 text-white">Filter</button>
+            <!-- remove filter button -->
             <button onclick="removeFilterTodo()" class="border rounded p-2 m-1 bg-blue-500 hover:bg-blue-700 text-white">Remove Filter</button>
             <br>
+            <!-- button for deleting all todo -->
             <button onclick="removeAllTodo()" class="border rounded p-2 m-1 bg-red-500 hover:bg-red-700 text-white">Clear All
                 Todo</button>
         </section>
 
+        <!-- section for the list of todo -->
         <section class="pt-2">
+            <!-- list title -->
             <header>
                 <h1 class="text-2xl font-semibold">List of Todos</h1>
             </header>
-        
+            <!-- list of todo -->
             <ul class="pt-2" id="todo-list">
                 <!-- Todo items will be dynamically added here -->
                 <li>No todos available</li>
